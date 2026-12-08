@@ -378,6 +378,7 @@ Optimize hardware execution, runtime scheduling, and cross-device or multi-robot
 
 - **[EFFICIENT VISION-LANGUAGE-ACTION MODELS FOR EMBODIED MANIPULATION: A SYSTEMATIC SURVEY](https://arxiv.org/pdf/2510.17111)** *(This work)*
 - **[A Survey on Efficient Vision-Language-Action Models](https://arxiv.org/pdf/2510.24795)**
+- **[Efficient and Trustworthy Execution of Embodied AI: A Cross-Layer Systems Survey](https://doi.org/10.20944/preprints202612.0221.v1)**
 
 <a id="citation"></a>
 ## Citation
