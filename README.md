@@ -16,14 +16,14 @@
 
 ## Paper Index
 
-**211 papers** · 13 categories
+**214 papers** · 13 categories
 
 | Research area | Papers | Topics |
 | --- | :---: | --- |
 | **3. Architectures & Compression** | **66** | [3.1 Lightweight Architectures](#lightweight-architectures) (27)<br>[3.2 Fast–Slow Architectures](#fast-slow-architectures) (17)<br>[3.3 Model Compression](#model-compression) (22) |
 | **4. Training & Adaptation** | **36** | [4.1 Efficient Supervised Learning](#efficient-supervised-learning) (18)<br>[4.2 Efficient Reinforcement Learning](#efficient-reinforcement-learning) (12)<br>[4.3 Efficient Fine-Tuning and Adaptation](#efficient-fine-tuning-and-adaptation) (6) |
-| **5. Inference** | **97** | [5.1 Token Pruning and Context Compression](#token-pruning-and-context-compression) (36)<br>[5.2 Dynamic Computation](#dynamic-computation) (12)<br>[5.3 Efficient Action Generation](#efficient-action-generation) (21)<br>[5.4 Caching and Computation Reuse](#caching-and-computation-reuse) (15)<br>[5.5 Action Chunking and Replanning](#action-chunking-and-replanning) (13) |
-| **6. Deployment** | **12** | [6.1 Runtime Optimization](#runtime-optimization) (8)<br>[6.2 Distributed Serving](#distributed-serving) (4) |
+| **5. Inference** | **99** | [5.1 Token Pruning and Context Compression](#token-pruning-and-context-compression) (36)<br>[5.2 Dynamic Computation](#dynamic-computation) (14)<br>[5.3 Efficient Action Generation](#efficient-action-generation) (21)<br>[5.4 Caching and Computation Reuse](#caching-and-computation-reuse) (15)<br>[5.5 Action Chunking and Replanning](#action-chunking-and-replanning) (13) |
+| **6. Deployment** | **13** | [6.1 Runtime Optimization](#runtime-optimization) (9)<br>[6.2 Distributed Serving](#distributed-serving) (4) |
 
 ## Timeline
 
@@ -253,16 +253,18 @@ Reduce computation within policy queries and control when predictions are reused
 - [**Fast and Accurate: An Adaptive VLA Inference Framework through Environment-aware Model Selection (EMS)**](https://arxiv.org/pdf/2608.06434) · `2026-08` · Environment-aware switching between a deliberative VLA and a high-frequency reactive policy.
 - [**Dreaming when Necessary: Advancing World Action Models with Adaptive Multi-Modal Reasoning (AdaWAM)**](https://arxiv.org/pdf/2606.07089) · `2026-06` · Dynamic routing between textual and visual reasoning to reduce unnecessary multimodal reasoning overhead.
 - [**Think Less, Act Early: Reinforced Latent Reasoning with Early Exit in Vision-Language-Action Models (AVA-VLA)**](https://arxiv.org/pdf/2606.15099) · `2026-06` · RL-denoised latent reasoning with adaptive early exit for lower-latency action prediction.
+- [**Test-time Sparsity for Extreme Fast Action Diffusion (TTS)**](https://arxiv.org/pdf/2605.13316) · `2026-05` · Dynamic test-time pruning with omnidirectional feature reuse achieves 92% FLOPs reduction and 5× speedup for action diffusion. <sub>Sec. 5.3, 5.4 · [Code](https://github.com/ky-ji/Test-time-Sparsity) · Venue: CVPR 2026</sub>
 - [**LoopVLA: Learning Sufficiency in Recurrent Refinement for Vision-Language-Action Models**](https://arxiv.org/pdf/2605.09948) · `2026-05` · Recurrent shared-block refinement with learned sufficiency scores for adaptive compute.
 - [**VLA-ATTC: Adaptive Test-Time Compute for VLA Models with Relative Action Critic Model**](https://arxiv.org/pdf/2605.01194) · `2026-05` · Uncertainty-triggered deliberation with a Relative Action Critic. <sub>Sec. 5.3</sub>
 - [**A1: A Fully Transparent Open-Source, Adaptive and Efficient Truncated Vision-Language-Action Model**](https://arxiv.org/pdf/2604.05672) · `2026-04` · Budget-aware adaptive inference for backbone and flow-matching head. <sub>[Code](https://github.com/ATeam-Research/A1)</sub>
 - [**DySL-VLA: Efficient Vision-Language-Action Model Inference via Dynamic-Static Layer-Skipping for Robot Manipulation**](https://arxiv.org/pdf/2602.22896) · `2026-02` · Dynamic-static layer skipping that prioritizes action-critical layers. <sub>[Code](https://github.com/PKU-SEC-Lab/DYSL_VLA)</sub>
-- [**Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models (EcoVLA)**](https://arxiv.org/pdf/2602.00780) · `2026-02` · Environment-aware adaptive channel pruning with interleaved orchestration.
 
 <details>
-<summary>Show remaining 4 papers</summary>
+<summary>Show remaining 6 papers</summary>
 
+- [**Environment-Aware Adaptive Pruning with Interleaved Inference Orchestration for Vision-Language-Action Models (EcoVLA)**](https://arxiv.org/pdf/2602.00780) · `2026-02` · Environment-aware adaptive channel pruning with interleaved orchestration.
 - [**Recurrent-Depth VLA: Implicit Test-Time Compute Scaling of Vision-Language-Action Models via Latent Iterative Reasoning (RD-VLA)**](https://arxiv.org/pdf/2602.07845) · `2026-02` · Recurrent latent refinement with adaptive stopping. <sub>[Code](https://github.com/rd-vla/rd-vla)</sub>
+- [**Sparse ActionGen: Accelerating Diffusion Policy with Real-time Pruning (SAG)**](https://arxiv.org/pdf/2601.12894) · `2026-01` · Observation-conditioned real-time pruner predicts global timestep-by-block sparsity masks with shared activation reuse for Diffusion Policy. <sub>Sec. 5.3, 5.4 · [Code](https://github.com/ky-ji/SAG) · Venue: ICML 2026</sub>
 - [**MoLe-VLA: Dynamic Layer-skipping Vision Language Action Model via Mixture-of-Layers for Efficient Robot Manipulation**](https://arxiv.org/pdf/2503.20384) · `2025-03` · Mixture-of-Layers VLA with a spatial-temporal router. <sub>[Code](https://github.com/RoyZry98/MoLe-VLA-Pytorch) · Venue: AAAI 2026</sub>
 - [**Efficient Diffusion Transformer Policies with Mixture of Expert Denoisers for Multitask Learning (MoDE)**](https://arxiv.org/pdf/2412.12953) · `2024-12` · Noise-conditioned routing selects denoising experts, with precomputed routing and expert fusion for inference. <sub>[Code](https://github.com/intuitive-robots/MoDE_Diffusion_Policy)</sub>
 - [**DeeR-VLA: Dynamic Inference of Multimodal Large Language Models for Efficient Robot Execution**](https://arxiv.org/pdf/2411.02359) · `2024-11` · Multi-exit MLLM-based VLA with resource-aware early termination. <sub>[Code](https://github.com/yueyang130/DeeR-VLA) · Venue: NeurIPS 2024</sub>
@@ -355,6 +357,7 @@ Optimize hardware execution, runtime scheduling, and cross-device or multi-robot
 <a id="runtime-optimization"></a>
 ### 6.1 Runtime Optimization
 
+- [**Real-Time VLAs with World Model Foresight (WM4VLA)**](https://arxiv.org/pdf/2612.17132) · `2026-12` · 6-stage acceleration compresses visual world models 133.5× to 31.3 ms on RTX 4090 to forecast execution-time observations for asynchronous VLA control. <sub>Sec. 5.5 · [Code](https://github.com/ky-ji/WM4VLA) · Venue: AAAI 2027</sub>
 - [**PhyAI: Real-Time Physical AI at the Edge, Scalable Rollouts in the Cloud**](https://arxiv.org/pdf/2608.03682) · `2026-08` · Unified latency-first VLA and WAM runtime across onboard, edge, and cloud deployments. <sub>[Code](https://github.com/mingti-org/phyai)</sub>
 - [**Embodied.cpp: A Portable Inference Runtime of Embodied AI Models on Heterogeneous Robots**](https://arxiv.org/pdf/2607.02501) · `2026-07` · Portable C++ runtime with modular multi-rate execution and heterogeneous robot/device adapters. <sub>[Code](https://github.com/SEU-PAISys/Embodied.cpp)</sub>
 - [**vla.cpp: A Unified Inference Runtime for Vision-Language-Action Models**](https://arxiv.org/pdf/2606.08094) · `2026-06` · Portable llama.cpp / ggml-based C++ runtime for flow-matching and diffusion VLA inference. <sub>[Code](https://github.com/VinRobotics/vla.cpp)</sub>
@@ -362,7 +365,13 @@ Optimize hardware execution, runtime scheduling, and cross-device or multi-robot
 - [**OxyGen: Unified KV Cache Management for VLA Inference under Multi-Task Parallelism**](https://arxiv.org/pdf/2603.14371) · `2026-03` · Shared KV management and cross-frame continuous batching coordinate concurrent action and language generation. <sub>[Code](https://github.com/air-embodied-brain/OxyGen)</sub>
 - [**ActionFlow: A Pipelined Action Acceleration for Vision Language Models on Edge**](https://arxiv.org/pdf/2512.20276) · `2025-12` · Pipelined scheduling with unified KV buffer.
 - [**Running VLAs at Real-time Speed**](https://arxiv.org/pdf/2510.26742) · `2025-10` · CUDA Graph replay and streaming execution reduce VLA inference overhead and action-delivery latency. <sub>[Code](https://github.com/Dexmal/realtime-vla)</sub>
+
+<details>
+<summary>Show remaining 1 paper</summary>
+
 - [**Real-Time Execution of Action Chunking Flow Policies (RTC)**](https://arxiv.org/pdf/2506.07339) · `2025-06` · Real-time chunking with freeze-and-inpaint. <sub>[Code](https://github.com/Physical-Intelligence/real-time-chunking-kinetix) · Venue: NeurIPS 2025</sub>
+
+</details>
 
 <a id="distributed-serving"></a>
 ### 6.2 Distributed Serving
